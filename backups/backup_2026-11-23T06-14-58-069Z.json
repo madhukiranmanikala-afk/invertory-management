@@ -1,0 +1,2896 @@
+{
+  "timestamp": "2026-11-23T06:14:58.727Z",
+  "tables": {
+    "roles": [
+      {
+        "id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "name": "owner",
+        "label": "Owner",
+        "description": "Full system access, can manage all users and modules",
+        "created_at": "2026-11-20T09:42:14.744Z",
+        "updated_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "75ca68cb-c75e-40b4-8150-3a84d01a6e77",
+        "name": "product",
+        "label": "Product Manager",
+        "description": "Can manage products, categories, and view stock/sales",
+        "created_at": "2026-11-20T09:42:14.744Z",
+        "updated_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "97d4c30d-0abc-454e-b455-c30653b198ab",
+        "name": "sales",
+        "label": "Sales Manager",
+        "description": "Can create sales, view orders and products",
+        "created_at": "2026-11-20T09:42:14.744Z",
+        "updated_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "d8b43164-ea5e-4921-9660-9312ad0b472f",
+        "name": "stock",
+        "label": "Stock Manager",
+        "description": "Can manage stock-in, stock-out, and stock adjustments",
+        "created_at": "2026-11-20T09:42:14.744Z",
+        "updated_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "1d477925-3c52-4b2c-bad9-3995ed4a6f95",
+        "name": "purchase",
+        "label": "Purchase Manager",
+        "description": "Can manage suppliers, purchase orders, and receiving",
+        "created_at": "2026-11-20T09:42:14.744Z",
+        "updated_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "bf1cdf58-1f85-487d-8e81-4f24ed6829ef",
+        "name": "orders",
+        "label": "Order Manager",
+        "description": "Can create and manage orders, update order status",
+        "created_at": "2026-11-20T09:42:14.744Z",
+        "updated_at": "2026-11-20T09:42:14.744Z"
+      }
+    ],
+    "permissions": [
+      {
+        "id": "d371a906-bff0-4944-a7a2-29f7e7a3d4ee",
+        "name": "users.view",
+        "description": "View user list",
+        "module": "users",
+        "action": "view",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "101e5a21-b659-4811-9817-26e956e17c44",
+        "name": "users.create",
+        "description": "Create new users",
+        "module": "users",
+        "action": "create",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "ad9fb957-5dcd-4041-9417-7260df4090c6",
+        "name": "users.update",
+        "description": "Edit user details",
+        "module": "users",
+        "action": "update",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "4fe1b6d9-c57b-4ebc-a8c0-9bafdf4d024c",
+        "name": "users.role",
+        "description": "Change user roles",
+        "module": "users",
+        "action": "role",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "cc4c46bc-330e-4a31-ac52-8a57ea9c8567",
+        "name": "users.status",
+        "description": "Activate/deactivate accounts",
+        "module": "users",
+        "action": "status",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "0922a412-868f-4d12-b804-24939f41adc6",
+        "name": "users.reset",
+        "description": "Reset user passwords",
+        "module": "users",
+        "action": "reset",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "9ab41b82-c065-4c9f-92d5-f9f20faffddd",
+        "name": "products.view",
+        "description": "View product list",
+        "module": "products",
+        "action": "view",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "e7ec6373-14e8-4c53-bece-7879bb462384",
+        "name": "products.create",
+        "description": "Create new products",
+        "module": "products",
+        "action": "create",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "09b57fc3-8fbc-43be-9949-107777e7484c",
+        "name": "products.update",
+        "description": "Edit product details",
+        "module": "products",
+        "action": "update",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "6d88728f-a63d-40c1-9a42-837453e26559",
+        "name": "products.delete",
+        "description": "Delete products",
+        "module": "products",
+        "action": "delete",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "35ba7ea3-f563-465e-aee0-8ba9f418d14f",
+        "name": "categories.view",
+        "description": "View categories",
+        "module": "categories",
+        "action": "view",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "30bd783d-de3d-4c97-8b00-34b90f05ccf7",
+        "name": "categories.create",
+        "description": "Create new categories",
+        "module": "categories",
+        "action": "create",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "585296f4-d98b-4b94-b434-4171e92e7c78",
+        "name": "categories.update",
+        "description": "Edit categories",
+        "module": "categories",
+        "action": "update",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "03eeaa79-b4d6-407d-9d73-34847ba3d863",
+        "name": "stock.view",
+        "description": "View stock and transactions",
+        "module": "stock",
+        "action": "view",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "26833617-e49c-4bbc-b863-e38d7acd770e",
+        "name": "stock.create",
+        "description": "Record stock transactions",
+        "module": "stock",
+        "action": "create",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "b8bf412b-9f25-4d5c-a713-48a80dfa9463",
+        "name": "stock.update",
+        "description": "Update stock transactions",
+        "module": "stock",
+        "action": "update",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "570a5e4d-1b34-477f-9745-f6d903c8f1f4",
+        "name": "stock.adjust",
+        "description": "Adjust stock levels",
+        "module": "stock",
+        "action": "adjust",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "c7442b6d-9fa7-4df6-b884-268632ff396e",
+        "name": "purchases.view",
+        "description": "View purchase orders",
+        "module": "purchases",
+        "action": "view",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "038e8340-c7f2-4e6c-a7af-eb18a39e7820",
+        "name": "purchases.create",
+        "description": "Create purchase orders",
+        "module": "purchases",
+        "action": "create",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "5477fa5e-6b5b-4ab3-9128-938465c3b5fd",
+        "name": "purchases.update",
+        "description": "Edit purchase orders",
+        "module": "purchases",
+        "action": "update",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "23ffccf8-29ab-4fa9-8f6b-66e743da0086",
+        "name": "purchases.receive",
+        "description": "Receive goods into stock",
+        "module": "purchases",
+        "action": "receive",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "82bd28f2-77c0-4dbf-a658-0313e26fa365",
+        "name": "sales.view",
+        "description": "View sales records",
+        "module": "sales",
+        "action": "view",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "36d4e28f-c9df-4920-92ac-86846f40ad65",
+        "name": "sales.create",
+        "description": "Create sales records",
+        "module": "sales",
+        "action": "create",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "081ee69b-e6c4-4db2-9bf2-5fc272c06599",
+        "name": "sales.update",
+        "description": "Update sales records",
+        "module": "sales",
+        "action": "update",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "5b678a62-9e08-4bd9-ab3e-da1cc6fbf64f",
+        "name": "orders.view",
+        "description": "View orders",
+        "module": "orders",
+        "action": "view",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "2011043b-4b59-4e93-9b37-6e5898be4243",
+        "name": "orders.create",
+        "description": "Create new orders",
+        "module": "orders",
+        "action": "create",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "895845bb-8ebe-4199-8e66-ee3351a03b7d",
+        "name": "orders.update",
+        "description": "Edit order details",
+        "module": "orders",
+        "action": "update",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "6d3a4e69-4845-4fd5-8b3b-1092a7d35514",
+        "name": "orders.status",
+        "description": "Update order status",
+        "module": "orders",
+        "action": "status",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "670ba04c-fd93-4f3d-8228-65343e74b617",
+        "name": "analytics.view",
+        "description": "View analytics and reports",
+        "module": "analytics",
+        "action": "view",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "ebcd2b83-a442-4ea6-ab6b-8bbd9b741fb3",
+        "name": "reports.generate",
+        "description": "Generate reports",
+        "module": "reports",
+        "action": "generate",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "db936e19-8b78-48d0-a390-3abe5af96d2e",
+        "name": "profile.update",
+        "description": "Update user profile",
+        "module": "profile",
+        "action": "update",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "2896b7f6-fa58-4cac-88cc-158c5aeeff94",
+        "name": "settings.manage",
+        "description": "Manage system settings",
+        "module": "settings",
+        "action": "manage",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "2d2624e6-05eb-4cb1-978c-364f651a3dd2",
+        "name": "activity.view",
+        "description": "View activity history",
+        "module": "activity",
+        "action": "view",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "3ac411bf-7d50-49d3-b7f8-1278359194fe",
+        "name": "activity.view.all",
+        "description": "View all activity records",
+        "module": "activity",
+        "action": "view_all",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "252eb2bf-0ca8-49fe-b784-82899eaa97a4",
+        "name": "notifications.view",
+        "description": "View notifications",
+        "module": "notifications",
+        "action": "view",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "849a5b3d-afe7-4c67-abca-801bd06ca470",
+        "name": "notifications.mark_read",
+        "description": "Mark notifications as read",
+        "module": "notifications",
+        "action": "mark_read",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "95b1fc8f-34cc-4f38-a17c-84638a59bb52",
+        "name": "products.update.owner",
+        "description": "Owner can update products from read-only view",
+        "module": "products",
+        "action": "update_owner",
+        "created_at": "2026-11-20T09:42:14.744Z"
+      }
+    ],
+    "role_permissions": [
+      {
+        "id": "8c3890e8-4909-484f-b965-cf9bde3bfe91",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "d371a906-bff0-4944-a7a2-29f7e7a3d4ee",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "845fca9c-c9c6-489c-9ce0-51c146cfd983",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "101e5a21-b659-4811-9817-26e956e17c44",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "4b7f178a-fac6-40cc-9ba8-06bc79366614",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "ad9fb957-5dcd-4041-9417-7260df4090c6",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "ae427f1d-47e9-4196-90e7-2887bc8d7994",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "4fe1b6d9-c57b-4ebc-a8c0-9bafdf4d024c",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "51a40ce9-b912-48bc-97d0-852ab16161ca",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "cc4c46bc-330e-4a31-ac52-8a57ea9c8567",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "32240090-2a44-44ce-bbfe-e27a6deebcd4",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "0922a412-868f-4d12-b804-24939f41adc6",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "3b2460e3-8968-45d5-a545-50a88d237916",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "9ab41b82-c065-4c9f-92d5-f9f20faffddd",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "d70dec8b-e86d-43b2-a345-dfa1ac8f942a",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "e7ec6373-14e8-4c53-bece-7879bb462384",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "aff4e1c9-d3b6-4896-b75a-9fa415b851aa",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "09b57fc3-8fbc-43be-9949-107777e7484c",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "8121e4fa-19fd-4282-ac83-46860d12410d",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "6d88728f-a63d-40c1-9a42-837453e26559",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "42564091-1c5b-4986-b79a-d7db2c085598",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "35ba7ea3-f563-465e-aee0-8ba9f418d14f",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "b43cd7d1-c26f-45d8-8b08-04835d081cfd",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "30bd783d-de3d-4c97-8b00-34b90f05ccf7",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "a4cbbe1a-13c2-42d6-8a09-77d744203a86",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "585296f4-d98b-4b94-b434-4171e92e7c78",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "e647e14c-1006-4ff4-8510-0af13f253700",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "03eeaa79-b4d6-407d-9d73-34847ba3d863",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "8ca39f6d-cf40-4ff2-91b6-b3b3fb3e13cf",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "26833617-e49c-4bbc-b863-e38d7acd770e",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "e710b521-9622-4a28-ac4b-fe6c33a26bf1",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "b8bf412b-9f25-4d5c-a713-48a80dfa9463",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "c28fe917-f069-42b6-8502-fe5ecf9b41c7",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "570a5e4d-1b34-477f-9745-f6d903c8f1f4",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "3e9de143-470d-42f0-ad8c-999afb7acdcb",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "c7442b6d-9fa7-4df6-b884-268632ff396e",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "4fd9a44a-8ea6-4666-8f97-56d93fc58860",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "038e8340-c7f2-4e6c-a7af-eb18a39e7820",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "946f5a2c-f9ba-42a1-81b1-266690c8d0eb",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "5477fa5e-6b5b-4ab3-9128-938465c3b5fd",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "fe268c57-dfd6-41ee-b9e1-3edde116c0e1",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "23ffccf8-29ab-4fa9-8f6b-66e743da0086",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "d9ed7e32-8424-4b2c-b2b6-5e6fe4285337",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "82bd28f2-77c0-4dbf-a658-0313e26fa365",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "c8a50da9-1250-4b4f-9ab7-a9b52b72f117",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "36d4e28f-c9df-4920-92ac-86846f40ad65",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "8eb07302-aa14-4465-899c-9bf0183007ec",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "081ee69b-e6c4-4db2-9bf2-5fc272c06599",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "24cdf0c7-996b-4bc4-a0d8-d08598d00cfe",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "5b678a62-9e08-4bd9-ab3e-da1cc6fbf64f",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "c16b9894-66d7-4f49-8a4a-f1899768bedd",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "2011043b-4b59-4e93-9b37-6e5898be4243",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "d6e4d117-48fb-42f2-a013-2667a0bc7f07",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "895845bb-8ebe-4199-8e66-ee3351a03b7d",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "626eb67b-b988-4fd9-8d76-2861d9f24ff3",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "6d3a4e69-4845-4fd5-8b3b-1092a7d35514",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "5513c0f9-5e5b-4f42-9f4f-1fbc953ff859",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "670ba04c-fd93-4f3d-8228-65343e74b617",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "5e2ca355-8107-43a7-905c-cd82e8e21dc8",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "ebcd2b83-a442-4ea6-ab6b-8bbd9b741fb3",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "d1856ae7-b59c-4a18-ac66-edc6bcb223b9",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "db936e19-8b78-48d0-a390-3abe5af96d2e",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "f4a82150-5a7d-4d60-be79-611ad396276e",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "2896b7f6-fa58-4cac-88cc-158c5aeeff94",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "f1a544f5-5980-47be-8337-9a5b5701838e",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "2d2624e6-05eb-4cb1-978c-364f651a3dd2",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "d34a203c-185a-4207-9412-b022da884a4d",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "3ac411bf-7d50-49d3-b7f8-1278359194fe",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "fabef7b9-8e17-4ae0-8973-fad7cd21ebf1",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "252eb2bf-0ca8-49fe-b784-82899eaa97a4",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "2c8155f4-e010-41f8-8897-55d844c6787f",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "849a5b3d-afe7-4c67-abca-801bd06ca470",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "9e3fb8c1-952e-4a10-8d0f-ba4848d97733",
+        "role_id": "0942a660-66f0-4bcc-9799-38179424fe6e",
+        "permission_id": "95b1fc8f-34cc-4f38-a17c-84638a59bb52",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "c2949d54-c582-46ba-b868-cc46d2e2925a",
+        "role_id": "75ca68cb-c75e-40b4-8150-3a84d01a6e77",
+        "permission_id": "9ab41b82-c065-4c9f-92d5-f9f20faffddd",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "aa530170-9bb0-4e1f-b50c-956901558166",
+        "role_id": "75ca68cb-c75e-40b4-8150-3a84d01a6e77",
+        "permission_id": "e7ec6373-14e8-4c53-bece-7879bb462384",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "d979570c-56df-4d8f-a9fb-ad67f623a49c",
+        "role_id": "75ca68cb-c75e-40b4-8150-3a84d01a6e77",
+        "permission_id": "09b57fc3-8fbc-43be-9949-107777e7484c",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "8aa4f0f7-017a-4a32-bf57-8613776abc28",
+        "role_id": "75ca68cb-c75e-40b4-8150-3a84d01a6e77",
+        "permission_id": "35ba7ea3-f563-465e-aee0-8ba9f418d14f",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "4b25c817-4a19-4301-9275-cdc2d1fffaba",
+        "role_id": "75ca68cb-c75e-40b4-8150-3a84d01a6e77",
+        "permission_id": "30bd783d-de3d-4c97-8b00-34b90f05ccf7",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "fa025633-f15a-45a1-a6ec-169961c0aa8b",
+        "role_id": "75ca68cb-c75e-40b4-8150-3a84d01a6e77",
+        "permission_id": "585296f4-d98b-4b94-b434-4171e92e7c78",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "5c78211e-dbc9-4133-a4a7-495942f27728",
+        "role_id": "75ca68cb-c75e-40b4-8150-3a84d01a6e77",
+        "permission_id": "670ba04c-fd93-4f3d-8228-65343e74b617",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "c84d1fb8-655e-40e1-8854-7781a4c037df",
+        "role_id": "75ca68cb-c75e-40b4-8150-3a84d01a6e77",
+        "permission_id": "ebcd2b83-a442-4ea6-ab6b-8bbd9b741fb3",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "d5309011-52c7-404e-9673-27fff6b02782",
+        "role_id": "75ca68cb-c75e-40b4-8150-3a84d01a6e77",
+        "permission_id": "db936e19-8b78-48d0-a390-3abe5af96d2e",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "971fc223-01c1-483f-81c5-e79089d3f14a",
+        "role_id": "75ca68cb-c75e-40b4-8150-3a84d01a6e77",
+        "permission_id": "2896b7f6-fa58-4cac-88cc-158c5aeeff94",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "26bf6e1b-36ae-47ef-9af4-a775b80f471c",
+        "role_id": "75ca68cb-c75e-40b4-8150-3a84d01a6e77",
+        "permission_id": "252eb2bf-0ca8-49fe-b784-82899eaa97a4",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "4359cdf1-0b4d-4f11-82e3-dad770721062",
+        "role_id": "97d4c30d-0abc-454e-b455-c30653b198ab",
+        "permission_id": "82bd28f2-77c0-4dbf-a658-0313e26fa365",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "89dea26b-c2bc-4519-a55a-bd966e6ed231",
+        "role_id": "97d4c30d-0abc-454e-b455-c30653b198ab",
+        "permission_id": "36d4e28f-c9df-4920-92ac-86846f40ad65",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "e96124c7-b21b-4377-bf38-7d30a9a8dc5e",
+        "role_id": "97d4c30d-0abc-454e-b455-c30653b198ab",
+        "permission_id": "081ee69b-e6c4-4db2-9bf2-5fc272c06599",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "9f631a29-9fc1-49a8-9c4e-783897d33740",
+        "role_id": "97d4c30d-0abc-454e-b455-c30653b198ab",
+        "permission_id": "670ba04c-fd93-4f3d-8228-65343e74b617",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "a5e2be30-acda-43e8-b357-a2e08a1c808f",
+        "role_id": "97d4c30d-0abc-454e-b455-c30653b198ab",
+        "permission_id": "ebcd2b83-a442-4ea6-ab6b-8bbd9b741fb3",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "affa3bab-3b9b-41f8-8e42-684ad88507f2",
+        "role_id": "97d4c30d-0abc-454e-b455-c30653b198ab",
+        "permission_id": "db936e19-8b78-48d0-a390-3abe5af96d2e",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "c3f2ce2f-14ba-44b2-96b8-d55eebd53292",
+        "role_id": "97d4c30d-0abc-454e-b455-c30653b198ab",
+        "permission_id": "2896b7f6-fa58-4cac-88cc-158c5aeeff94",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "642c5b32-1740-40b9-bb78-a893f4f5ea85",
+        "role_id": "97d4c30d-0abc-454e-b455-c30653b198ab",
+        "permission_id": "252eb2bf-0ca8-49fe-b784-82899eaa97a4",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "9683d392-4b4c-4610-be52-78509fd2590e",
+        "role_id": "d8b43164-ea5e-4921-9660-9312ad0b472f",
+        "permission_id": "03eeaa79-b4d6-407d-9d73-34847ba3d863",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "0bd25def-6200-49b3-abf9-b711d12183d7",
+        "role_id": "d8b43164-ea5e-4921-9660-9312ad0b472f",
+        "permission_id": "26833617-e49c-4bbc-b863-e38d7acd770e",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "cfbf9416-d017-4074-8a59-89b00052cfe1",
+        "role_id": "d8b43164-ea5e-4921-9660-9312ad0b472f",
+        "permission_id": "b8bf412b-9f25-4d5c-a713-48a80dfa9463",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "c60086c4-9b5f-47b3-af49-b5aa7069a0c5",
+        "role_id": "d8b43164-ea5e-4921-9660-9312ad0b472f",
+        "permission_id": "570a5e4d-1b34-477f-9745-f6d903c8f1f4",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "611b1ac8-e720-4f5e-914d-2855bbcb7312",
+        "role_id": "d8b43164-ea5e-4921-9660-9312ad0b472f",
+        "permission_id": "670ba04c-fd93-4f3d-8228-65343e74b617",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "aa4b38f0-fc52-4f50-a7a6-eb867ac61d86",
+        "role_id": "d8b43164-ea5e-4921-9660-9312ad0b472f",
+        "permission_id": "ebcd2b83-a442-4ea6-ab6b-8bbd9b741fb3",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "e7fbf861-0828-4a09-8994-894729c5af89",
+        "role_id": "d8b43164-ea5e-4921-9660-9312ad0b472f",
+        "permission_id": "db936e19-8b78-48d0-a390-3abe5af96d2e",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "899d8fad-8cfd-4b8d-b043-156683bad70d",
+        "role_id": "d8b43164-ea5e-4921-9660-9312ad0b472f",
+        "permission_id": "2896b7f6-fa58-4cac-88cc-158c5aeeff94",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "90acb198-499b-4167-b29d-4f8b2934f199",
+        "role_id": "d8b43164-ea5e-4921-9660-9312ad0b472f",
+        "permission_id": "252eb2bf-0ca8-49fe-b784-82899eaa97a4",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "5c578fb6-2626-4f44-99d5-b1a9906da7d3",
+        "role_id": "1d477925-3c52-4b2c-bad9-3995ed4a6f95",
+        "permission_id": "c7442b6d-9fa7-4df6-b884-268632ff396e",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "2d43ecb3-2fdf-4ad4-8e62-bc3a4e442d13",
+        "role_id": "1d477925-3c52-4b2c-bad9-3995ed4a6f95",
+        "permission_id": "038e8340-c7f2-4e6c-a7af-eb18a39e7820",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "65fb8585-1c7e-461b-aefb-8a2224ed1a79",
+        "role_id": "1d477925-3c52-4b2c-bad9-3995ed4a6f95",
+        "permission_id": "5477fa5e-6b5b-4ab3-9128-938465c3b5fd",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "4252793f-afac-4a44-a07f-2406eae31c14",
+        "role_id": "1d477925-3c52-4b2c-bad9-3995ed4a6f95",
+        "permission_id": "23ffccf8-29ab-4fa9-8f6b-66e743da0086",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "dea3a103-42c0-47d7-bfa5-4b5123977f9d",
+        "role_id": "1d477925-3c52-4b2c-bad9-3995ed4a6f95",
+        "permission_id": "670ba04c-fd93-4f3d-8228-65343e74b617",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "2e63a733-c104-4800-8aa1-59402612ef51",
+        "role_id": "1d477925-3c52-4b2c-bad9-3995ed4a6f95",
+        "permission_id": "ebcd2b83-a442-4ea6-ab6b-8bbd9b741fb3",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "fed9f085-e24f-4dab-bc5e-318dffbafee2",
+        "role_id": "1d477925-3c52-4b2c-bad9-3995ed4a6f95",
+        "permission_id": "db936e19-8b78-48d0-a390-3abe5af96d2e",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "2e7b0c54-de29-407d-9fd7-56632a54f113",
+        "role_id": "1d477925-3c52-4b2c-bad9-3995ed4a6f95",
+        "permission_id": "2896b7f6-fa58-4cac-88cc-158c5aeeff94",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "db28cecd-fcc2-4045-a207-ad59e151f975",
+        "role_id": "1d477925-3c52-4b2c-bad9-3995ed4a6f95",
+        "permission_id": "252eb2bf-0ca8-49fe-b784-82899eaa97a4",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "e625f0e9-dd3c-4fd3-82a5-02c1cc52f742",
+        "role_id": "bf1cdf58-1f85-487d-8e81-4f24ed6829ef",
+        "permission_id": "5b678a62-9e08-4bd9-ab3e-da1cc6fbf64f",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "a49c6cc2-1b6c-4ff5-a847-1de6062189cc",
+        "role_id": "bf1cdf58-1f85-487d-8e81-4f24ed6829ef",
+        "permission_id": "2011043b-4b59-4e93-9b37-6e5898be4243",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "5a650697-2172-419f-84c5-ae538d930e40",
+        "role_id": "bf1cdf58-1f85-487d-8e81-4f24ed6829ef",
+        "permission_id": "895845bb-8ebe-4199-8e66-ee3351a03b7d",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "ccbff59a-ea37-4b0d-b1a0-b5d7b41a384c",
+        "role_id": "bf1cdf58-1f85-487d-8e81-4f24ed6829ef",
+        "permission_id": "6d3a4e69-4845-4fd5-8b3b-1092a7d35514",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "404a2775-cddf-4479-b5a9-06ce483866c1",
+        "role_id": "bf1cdf58-1f85-487d-8e81-4f24ed6829ef",
+        "permission_id": "670ba04c-fd93-4f3d-8228-65343e74b617",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "92790630-af59-47bd-a7d0-4bf39080551b",
+        "role_id": "bf1cdf58-1f85-487d-8e81-4f24ed6829ef",
+        "permission_id": "ebcd2b83-a442-4ea6-ab6b-8bbd9b741fb3",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "fa31e9a6-4c81-46db-8e08-9e21c264926b",
+        "role_id": "bf1cdf58-1f85-487d-8e81-4f24ed6829ef",
+        "permission_id": "db936e19-8b78-48d0-a390-3abe5af96d2e",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "7291af5c-cc7d-4392-b93d-b935d28c22e3",
+        "role_id": "bf1cdf58-1f85-487d-8e81-4f24ed6829ef",
+        "permission_id": "2896b7f6-fa58-4cac-88cc-158c5aeeff94",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      },
+      {
+        "id": "97f06140-8534-4bcc-a12b-1b8fd1effea4",
+        "role_id": "bf1cdf58-1f85-487d-8e81-4f24ed6829ef",
+        "permission_id": "252eb2bf-0ca8-49fe-b784-82899eaa97a4",
+        "granted": true,
+        "created_at": "2026-11-20T09:42:14.744Z"
+      }
+    ],
+    "users": [
+      {
+        "id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "name": "System Owner",
+        "email": "owner@inventory.com",
+        "password": "$2a$12$3hhKcfEA/c8f/f3QYKFQY.7LuA5BXkj5g.v/hyjHagfV6000DlyrG",
+        "role": "owner",
+        "status": "active",
+        "phone": "+91 99999 99999",
+        "avatar": null,
+        "photo": null,
+        "last_login": "2026-11-23T06:12:51.111Z",
+        "last_ip": null,
+        "session_version": 1,
+        "created_at": "2026-11-20T09:42:14.744Z",
+        "updated_at": "2026-11-23T06:12:51.111Z"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222",
+        "name": "Product Manager",
+        "email": "product@inventory.com",
+        "password": "$2a$12$IuVEIEHeRVLzhOQ3MYpge.lQl247hehWvJQccD7MGqSTk8vWg8Vnu",
+        "role": "product",
+        "status": "active",
+        "phone": "+91 98765 43211",
+        "avatar": null,
+        "photo": null,
+        "last_login": "2026-11-23T06:12:52.047Z",
+        "last_ip": null,
+        "session_version": 1,
+        "created_at": "2026-11-20T09:42:15.709Z",
+        "updated_at": "2026-11-23T06:12:52.047Z"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333",
+        "name": "Sales Manager",
+        "email": "sales@inventory.com",
+        "password": "$2a$12$rOsulvxLm58FyL15gR/FveD5boEIQJg3LilAzi6jGObIAajN3rKlS",
+        "role": "sales",
+        "status": "active",
+        "phone": "+91 98765 43212",
+        "avatar": null,
+        "photo": null,
+        "last_login": "2026-11-23T06:12:52.962Z",
+        "last_ip": null,
+        "session_version": 1,
+        "created_at": "2026-11-20T09:42:16.510Z",
+        "updated_at": "2026-11-23T06:12:52.962Z"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444444",
+        "name": "Stock Manager",
+        "email": "stock@inventory.com",
+        "password": "$2a$12$mRpP8Vbf69Jl6i1rSFrFgeqc107Y0GsH4w4K/NmKibBqWwADwIG0S",
+        "role": "stock",
+        "status": "active",
+        "phone": "+91 98765 43213",
+        "avatar": null,
+        "photo": null,
+        "last_login": "2026-11-23T06:12:53.922Z",
+        "last_ip": null,
+        "session_version": 1,
+        "created_at": "2026-11-20T09:42:17.053Z",
+        "updated_at": "2026-11-23T06:12:53.922Z"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555555",
+        "name": "Purchase Manager",
+        "email": "purchase@inventory.com",
+        "password": "$2a$12$auwRHL.n42jQmaDeITmtvu1qE70ctu1cLzaLQPYwf5SCbD47FKbwy",
+        "role": "purchase",
+        "status": "active",
+        "phone": "+91 98765 43214",
+        "avatar": null,
+        "photo": null,
+        "last_login": "2026-11-23T06:12:54.838Z",
+        "last_ip": null,
+        "session_version": 1,
+        "created_at": "2026-11-20T09:42:17.675Z",
+        "updated_at": "2026-11-23T06:12:54.838Z"
+      },
+      {
+        "id": "66666666-6666-4666-8666-666666666666",
+        "name": "Order Manager",
+        "email": "orders@inventory.com",
+        "password": "$2a$12$TqcJz57oz9Tgis.IvZl/P.Oak7.ME41H3m4A5iegG790m1kX9KqyG",
+        "role": "orders",
+        "status": "active",
+        "phone": "+91 98765 43215",
+        "avatar": null,
+        "photo": null,
+        "last_login": "2026-11-23T06:12:55.746Z",
+        "last_ip": null,
+        "session_version": 1,
+        "created_at": "2026-11-20T09:42:18.205Z",
+        "updated_at": "2026-11-23T06:12:55.746Z"
+      }
+    ],
+    "settings": [],
+    "categories": [
+      {
+        "id": "4d80536d-a1da-4834-98be-852978b56d0b",
+        "name": "Electronics",
+        "description": "Electronic devices and accessories",
+        "parent_id": null,
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "35e2bc87-29f4-45d6-94ce-62166e918bff",
+        "name": "Accessories",
+        "description": "Computer and phone accessories",
+        "parent_id": null,
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "458dad5c-ce74-4d1a-ba03-f6f5dfb79ed2",
+        "name": "Furniture",
+        "description": "Office and home furniture",
+        "parent_id": null,
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "524db5f9-5f7b-4ffb-a7e5-47438bb34b77",
+        "name": "Office",
+        "description": "Office supplies and equipment",
+        "parent_id": null,
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "cd7cc20b-bc1a-4753-9dac-5dc13146f0f8",
+        "name": "Storage",
+        "description": "Storage and organization solutions",
+        "parent_id": null,
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      }
+    ],
+    "products": [
+      {
+        "id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "name": "Aurora Desk Lamp",
+        "sku": "ELEC-1001",
+        "category_id": "4d80536d-a1da-4834-98be-852978b56d0b",
+        "price": "68.00",
+        "quantity": 42,
+        "min_level": 10,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "a78a5821-6acd-4c1d-8a6b-6b0dd214f8a3",
+        "name": "Vertex Wireless Mouse",
+        "sku": "ACC-2001",
+        "category_id": "35e2bc87-29f4-45d6-94ce-62166e918bff",
+        "price": "29.50",
+        "quantity": 8,
+        "min_level": 10,
+        "status": "Low Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "c7d51db8-5ea4-4d3b-b6fa-90581dd2d0fb",
+        "name": "Nimbus Mechanical Keyboard",
+        "sku": "ACC-2002",
+        "category_id": "35e2bc87-29f4-45d6-94ce-62166e918bff",
+        "price": "89.00",
+        "quantity": 0,
+        "min_level": 8,
+        "status": "Out of Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "a1b97821-e5a5-4063-a2c1-3cf97b0ff450",
+        "name": "Solstice 27\" Monitor",
+        "sku": "ELEC-1002",
+        "category_id": "4d80536d-a1da-4834-98be-852978b56d0b",
+        "price": "319.00",
+        "quantity": 23,
+        "min_level": 6,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "a9489a8a-7e8f-4262-be06-22bb6d445e9c",
+        "name": "Orbit USB-C Hub",
+        "sku": "ACC-2003",
+        "category_id": "35e2bc87-29f4-45d6-94ce-62166e918bff",
+        "price": "54.00",
+        "quantity": 15,
+        "min_level": 12,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "46a1a024-079e-445f-9a0e-dd04d1c0f7ef",
+        "name": "Timber Standing Desk",
+        "sku": "FURN-3001",
+        "category_id": "458dad5c-ce74-4d1a-ba03-f6f5dfb79ed2",
+        "price": "549.00",
+        "quantity": 7,
+        "min_level": 5,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "a1afa975-b63f-4f75-bc4f-7b23315c5d81",
+        "name": "Halo Ergonomic Chair",
+        "sku": "FURN-3002",
+        "category_id": "458dad5c-ce74-4d1a-ba03-f6f5dfb79ed2",
+        "price": "279.00",
+        "quantity": 12,
+        "min_level": 8,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "0cecde76-b25c-4e91-9895-cd59b843091e",
+        "name": "Vault Filing Cabinet",
+        "sku": "STOR-4001",
+        "category_id": "cd7cc20b-bc1a-4753-9dac-5dc13146f0f8",
+        "price": "199.00",
+        "quantity": 4,
+        "min_level": 6,
+        "status": "Low Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "d29102ef-479e-4570-bea0-fbd70f3bbaf6",
+        "name": "Pinnacle Notebook Set",
+        "sku": "OFF-5001",
+        "category_id": "524db5f9-5f7b-4ffb-a7e5-47438bb34b77",
+        "price": "18.50",
+        "quantity": 120,
+        "min_level": 30,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "d9a47e98-3f33-4082-b916-b2a6b3445314",
+        "name": "Flux Gel Pens (12)",
+        "sku": "OFF-5002",
+        "category_id": "524db5f9-5f7b-4ffb-a7e5-47438bb34b77",
+        "price": "9.75",
+        "quantity": 210,
+        "min_level": 40,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "8e4dafb9-a3f6-4b29-84ff-ec2a1161540d",
+        "name": "Nexus Laptop Sleeve",
+        "sku": "ACC-2004",
+        "category_id": "35e2bc87-29f4-45d6-94ce-62166e918bff",
+        "price": "39.00",
+        "quantity": 26,
+        "min_level": 10,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "c1b1819b-4f88-4ec2-8774-ed81a33f9de8",
+        "name": "Prism HD Webcam",
+        "sku": "ELEC-1003",
+        "category_id": "4d80536d-a1da-4834-98be-852978b56d0b",
+        "price": "74.00",
+        "quantity": 18,
+        "min_level": 8,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "5565ee22-f454-4b60-8585-acbbda4d09e0",
+        "name": "Echo Conference Speaker",
+        "sku": "ELEC-1004",
+        "category_id": "4d80536d-a1da-4834-98be-852978b56d0b",
+        "price": "129.00",
+        "quantity": 0,
+        "min_level": 5,
+        "status": "Out of Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "25b07ca3-8a40-4d10-887b-ba9653e61dc6",
+        "name": "Atlas Storage Bin",
+        "sku": "STOR-4002",
+        "category_id": "cd7cc20b-bc1a-4753-9dac-5dc13146f0f8",
+        "price": "24.00",
+        "quantity": 64,
+        "min_level": 20,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "957f7916-cc27-4745-91a2-319402fabe86",
+        "name": "Summit Whiteboard",
+        "sku": "OFF-5003",
+        "category_id": "524db5f9-5f7b-4ffb-a7e5-47438bb34b77",
+        "price": "145.00",
+        "quantity": 9,
+        "min_level": 4,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "14fb26d8-4e4b-442e-9c48-475143b44bc3",
+        "name": "Drift Ergonomic Footrest",
+        "sku": "FURN-3003",
+        "category_id": "458dad5c-ce74-4d1a-ba03-f6f5dfb79ed2",
+        "price": "59.00",
+        "quantity": 3,
+        "min_level": 6,
+        "status": "Low Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "cb5405f4-80f4-43db-893c-ee18182cbfd5",
+        "name": "Photon Power Bank",
+        "sku": "ELEC-1005",
+        "category_id": "4d80536d-a1da-4834-98be-852978b56d0b",
+        "price": "42.00",
+        "quantity": 55,
+        "min_level": 15,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "eee8eb9c-bc6b-4251-948d-8f9c8458e17a",
+        "name": "Anchor Cable Organizer",
+        "sku": "ACC-2005",
+        "category_id": "35e2bc87-29f4-45d6-94ce-62166e918bff",
+        "price": "14.00",
+        "quantity": 31,
+        "min_level": 12,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "88167b6c-fafc-4a3a-aed2-81162d04c56d",
+        "name": "Cedar Desk Organizer",
+        "sku": "OFF-5004",
+        "category_id": "524db5f9-5f7b-4ffb-a7e5-47438bb34b77",
+        "price": "32.00",
+        "quantity": 6,
+        "min_level": 8,
+        "status": "Low Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "fe8a9005-28d9-4db0-b5a0-be1b900ede3e",
+        "name": "Meridian Monitor Arm",
+        "sku": "FURN-3004",
+        "category_id": "458dad5c-ce74-4d1a-ba03-f6f5dfb79ed2",
+        "price": "115.00",
+        "quantity": 14,
+        "min_level": 6,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "5ab9e3d8-c3b6-4085-ba3c-fabc72001a37",
+        "name": "Bunker Archive Box",
+        "sku": "STOR-4003",
+        "category_id": "cd7cc20b-bc1a-4753-9dac-5dc13146f0f8",
+        "price": "11.00",
+        "quantity": 88,
+        "min_level": 25,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "8bf32e2d-7ccb-463f-8c5d-8f97281787a8",
+        "name": "Lumina LED Strip",
+        "sku": "ELEC-1006",
+        "category_id": "4d80536d-a1da-4834-98be-852978b56d0b",
+        "price": "27.00",
+        "quantity": 19,
+        "min_level": 10,
+        "status": "In Stock",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      }
+    ],
+    "suppliers": [
+      {
+        "id": "ac496e5f-dd06-4d0d-9304-3315408a1d48",
+        "name": "Northwind Supply Co.",
+        "contact_person": "Laura Simmons",
+        "email": "laura@northwindsupply.com",
+        "phone": "+91 98765 43225",
+        "address": "12 Northwind Way, Bangalore",
+        "status": "active",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "35b0f907-c52c-4c74-ab3d-ba7c0f67b7ec",
+        "name": "Meridian Wholesale",
+        "contact_person": "Victor Hale",
+        "email": "victor@meridianwholesale.com",
+        "phone": "+91 98765 43226",
+        "address": "45 Meridian Blvd, Mumbai",
+        "status": "active",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "b33985af-5347-4e57-84d8-97804228d247",
+        "name": "Harbor Goods",
+        "contact_person": "Nina Park",
+        "email": "nina@harborgoods.com",
+        "phone": "+91 98765 43227",
+        "address": "78 Harbor Lane, Chennai",
+        "status": "active",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "2a688ffd-71a5-49c0-a44f-a6031ac1a1b1",
+        "name": "Brightline Imports",
+        "contact_person": "Omar Haddad",
+        "email": "omar@brightlineimports.com",
+        "phone": "+91 98765 43228",
+        "address": "90 Brightline Rd, Delhi",
+        "status": "active",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "5964d8ab-0a9d-445d-aaf9-f7e334989797",
+        "name": "Summit Distribution",
+        "contact_person": "Ruth Alvarez",
+        "email": "ruth@summitdistribution.com",
+        "phone": "+91 98765 43229",
+        "address": "101 Summit Park, Pune",
+        "status": "active",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "e5c34a14-cd51-4ce9-9ef6-0b5fc911d063",
+        "name": "Cedar & Co.",
+        "contact_person": "Peter Lindqvist",
+        "email": "peter@cedarandco.com",
+        "phone": "+91 98765 43230",
+        "address": "22 Cedar Avenue, Hyderabad",
+        "status": "active",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "c5edace1-f42e-4e9c-aaa9-21623dfe1201",
+        "name": "Atlas Trade Partners",
+        "contact_person": "Amara Okafor",
+        "email": "amara@atlastrade.com",
+        "phone": "+91 98765 43231",
+        "address": "33 Atlas Street, Kolkata",
+        "status": "active",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "117c15d1-99e1-44b7-9d2a-be07b763c85e",
+        "name": "Vertex Sourcing",
+        "contact_person": "Kenji Mori",
+        "email": "kenji@vertexsourcing.com",
+        "phone": "+91 98765 43232",
+        "address": "55 Vertex Plaza, Ahmedabad",
+        "status": "active",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      }
+    ],
+    "purchase_orders": [
+      {
+        "id": "364706c2-8d2b-4f29-afb7-6d02d418f80e",
+        "supplier_id": "ac496e5f-dd06-4d0d-9304-3315408a1d48",
+        "total": "2450.00",
+        "qty_ordered": 40,
+        "qty_received": 40,
+        "status": "Received",
+        "date": "2026-11-23T06:00:56.769Z",
+        "received_at": null,
+        "created_by": "55555555-5555-4555-8555-555555555555",
+        "notes": "Stock replenishment",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "bc0561e0-1517-419e-acb5-448d26cdb774",
+        "supplier_id": "35b0f907-c52c-4c74-ab3d-ba7c0f67b7ec",
+        "total": "1890.00",
+        "qty_ordered": 30,
+        "qty_received": 12,
+        "status": "Partially Received",
+        "date": "2026-11-23T06:00:56.769Z",
+        "received_at": null,
+        "created_by": "55555555-5555-4555-8555-555555555555",
+        "notes": "Stock replenishment",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "bb19ea62-2738-4803-85f8-8ea0a04fd4e6",
+        "supplier_id": "b33985af-5347-4e57-84d8-97804228d247",
+        "total": "980.00",
+        "qty_ordered": 20,
+        "qty_received": 0,
+        "status": "Pending",
+        "date": "2026-11-23T06:00:56.769Z",
+        "received_at": null,
+        "created_by": "55555555-5555-4555-8555-555555555555",
+        "notes": "Stock replenishment",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "6cf6bdda-7023-4cb9-b230-880a7d3b2909",
+        "supplier_id": "2a688ffd-71a5-49c0-a44f-a6031ac1a1b1",
+        "total": "1315.50",
+        "qty_ordered": 15,
+        "qty_received": 15,
+        "status": "Received",
+        "date": "2026-11-23T06:00:56.769Z",
+        "received_at": null,
+        "created_by": "55555555-5555-4555-8555-555555555555",
+        "notes": "Stock replenishment",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "ad0e8e9f-d22f-43b3-a8f9-d5ce8f20a671",
+        "supplier_id": "5964d8ab-0a9d-445d-aaf9-f7e334989797",
+        "total": "1675.00",
+        "qty_ordered": 25,
+        "qty_received": 10,
+        "status": "Partially Received",
+        "date": "2026-11-23T06:00:56.769Z",
+        "received_at": null,
+        "created_by": "55555555-5555-4555-8555-555555555555",
+        "notes": "Stock replenishment",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "46fdfac5-e7a9-42a4-9fd2-08d4687f7ba4",
+        "supplier_id": "e5c34a14-cd51-4ce9-9ef6-0b5fc911d063",
+        "total": "2840.00",
+        "qty_ordered": 50,
+        "qty_received": 0,
+        "status": "Pending",
+        "date": "2026-11-23T06:00:56.769Z",
+        "received_at": null,
+        "created_by": "55555555-5555-4555-8555-555555555555",
+        "notes": "Stock replenishment",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "0361bb25-0a50-4eee-935f-30a3544e0f6b",
+        "supplier_id": "c5edace1-f42e-4e9c-aaa9-21623dfe1201",
+        "total": "748.25",
+        "qty_ordered": 12,
+        "qty_received": 12,
+        "status": "Received",
+        "date": "2026-11-23T06:00:56.769Z",
+        "received_at": null,
+        "created_by": "55555555-5555-4555-8555-555555555555",
+        "notes": "Stock replenishment",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "c8eee14c-27c2-44f3-a40d-5311ff6d94aa",
+        "supplier_id": "117c15d1-99e1-44b7-9d2a-be07b763c85e",
+        "total": "1125.00",
+        "qty_ordered": 18,
+        "qty_received": 0,
+        "status": "Pending",
+        "date": "2026-11-23T06:00:56.769Z",
+        "received_at": null,
+        "created_by": "55555555-5555-4555-8555-555555555555",
+        "notes": "Stock replenishment",
+        "created_at": "2026-11-23T06:00:56.769Z",
+        "updated_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "671b7e57-41e0-43c6-886f-49c77093e0f0",
+        "supplier_id": "c5edace1-f42e-4e9c-aaa9-21623dfe1201",
+        "total": "400.00",
+        "qty_ordered": 20,
+        "qty_received": 20,
+        "status": "Received",
+        "date": "2026-11-23T06:13:00.163Z",
+        "received_at": "2026-11-23T06:13:00.858Z",
+        "created_by": "55555555-5555-4555-8555-555555555555",
+        "notes": "Audit test PO",
+        "created_at": "2026-11-23T06:13:00.163Z",
+        "updated_at": "2026-11-23T06:13:00.858Z"
+      }
+    ],
+    "purchase_order_items": [
+      {
+        "id": "bf9d6add-8bb0-4baf-867a-9735310deecf",
+        "purchase_order_id": "364706c2-8d2b-4f29-afb7-6d02d418f80e",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 40,
+        "unit_price": "61.00",
+        "total": "2450.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "09d377c4-95c3-46a5-a0af-f838d7840a46",
+        "purchase_order_id": "bc0561e0-1517-419e-acb5-448d26cdb774",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 30,
+        "unit_price": "63.00",
+        "total": "1890.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "a30a858e-01e6-4362-b2db-0c83b01c9738",
+        "purchase_order_id": "bb19ea62-2738-4803-85f8-8ea0a04fd4e6",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 20,
+        "unit_price": "49.00",
+        "total": "980.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "b4efbe95-c8fb-41c6-8f92-126ea292e048",
+        "purchase_order_id": "6cf6bdda-7023-4cb9-b230-880a7d3b2909",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 15,
+        "unit_price": "88.00",
+        "total": "1315.50",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "df13aed4-8725-4bd4-bf34-4c2a44960b70",
+        "purchase_order_id": "ad0e8e9f-d22f-43b3-a8f9-d5ce8f20a671",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 25,
+        "unit_price": "67.00",
+        "total": "1675.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "ca4e7a9a-9607-42c9-ab36-0983e9764706",
+        "purchase_order_id": "46fdfac5-e7a9-42a4-9fd2-08d4687f7ba4",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 50,
+        "unit_price": "57.00",
+        "total": "2840.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "718fa907-c6d6-4846-acde-9b9fcf820fcf",
+        "purchase_order_id": "0361bb25-0a50-4eee-935f-30a3544e0f6b",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 12,
+        "unit_price": "62.00",
+        "total": "748.25",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "9792034b-e7c0-48a8-b062-b2aa344d1088",
+        "purchase_order_id": "c8eee14c-27c2-44f3-a40d-5311ff6d94aa",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 18,
+        "unit_price": "63.00",
+        "total": "1125.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      }
+    ],
+    "sales": [
+      {
+        "id": "ed2a5a8f-1a00-44e2-8435-3b93f81396cf",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "total": "486.50",
+        "items_count": 4,
+        "status": "completed",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "3a5ee0e1-d165-4fc2-b172-03762bb47d72",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "total": "138.00",
+        "items_count": 2,
+        "status": "completed",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "370da87d-802e-4c19-abf7-da2fd00ee1a3",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "total": "274.25",
+        "items_count": 3,
+        "status": "completed",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "a8c45bd9-92b8-4301-98a8-29dd70724726",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "total": "319.00",
+        "items_count": 1,
+        "status": "completed",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "79953278-60b5-4b0f-b421-5d8ed001a664",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "total": "542.75",
+        "items_count": 6,
+        "status": "completed",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "0b02e568-15c3-4388-86a6-a8bcb2d36d48",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "total": "107.50",
+        "items_count": 2,
+        "status": "completed",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "623b7560-3973-41ff-9f5a-785721b91161",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "total": "617.00",
+        "items_count": 5,
+        "status": "completed",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "b3dd44a0-cff4-4ac3-a9b3-aa6e86aea168",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "total": "196.25",
+        "items_count": 3,
+        "status": "completed",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "220cf738-b086-4f1a-81ae-3b4e7db2722a",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "total": "358.00",
+        "items_count": 4,
+        "status": "completed",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "01304311-0571-4e0d-8ed0-4d53879cb1cb",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "total": "249.50",
+        "items_count": 2,
+        "status": "completed",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "74fa5b9e-2b67-443a-b7f5-69f5a293f51f",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "total": "224.00",
+        "items_count": 8,
+        "status": "completed",
+        "date": "2026-11-23T06:12:59.548Z",
+        "created_at": "2026-11-23T06:12:59.548Z"
+      }
+    ],
+    "sale_items": [
+      {
+        "id": "273e8916-7499-450d-9a62-f40deee91680",
+        "sale_id": "ed2a5a8f-1a00-44e2-8435-3b93f81396cf",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 1,
+        "unit_price": "68.00",
+        "total": "68.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "81e0b4d4-45f8-4f4a-b198-11edaf5bcfba",
+        "sale_id": "3a5ee0e1-d165-4fc2-b172-03762bb47d72",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 1,
+        "unit_price": "68.00",
+        "total": "68.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "bbf5126c-0565-4aa9-b9ea-1fef297f1117",
+        "sale_id": "370da87d-802e-4c19-abf7-da2fd00ee1a3",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 1,
+        "unit_price": "68.00",
+        "total": "68.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "d5242bf8-85d4-4291-bf46-dced32ba5dd9",
+        "sale_id": "a8c45bd9-92b8-4301-98a8-29dd70724726",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 1,
+        "unit_price": "68.00",
+        "total": "68.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "7ebc3eab-c10d-439d-944a-f5c3d68b1f55",
+        "sale_id": "79953278-60b5-4b0f-b421-5d8ed001a664",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 1,
+        "unit_price": "68.00",
+        "total": "68.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "664b0818-b843-4414-b6e4-f4da0c0addf3",
+        "sale_id": "0b02e568-15c3-4388-86a6-a8bcb2d36d48",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 1,
+        "unit_price": "68.00",
+        "total": "68.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "aa9e8f09-4934-4516-b543-01fe61cb6fe7",
+        "sale_id": "623b7560-3973-41ff-9f5a-785721b91161",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 1,
+        "unit_price": "68.00",
+        "total": "68.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "63f853bf-665b-4fc8-94aa-5648f94ea6e3",
+        "sale_id": "b3dd44a0-cff4-4ac3-a9b3-aa6e86aea168",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 1,
+        "unit_price": "68.00",
+        "total": "68.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "3b914b2e-2824-47a8-8745-67f260585483",
+        "sale_id": "220cf738-b086-4f1a-81ae-3b4e7db2722a",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 1,
+        "unit_price": "68.00",
+        "total": "68.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "09d6abd2-3ea7-4646-83d9-4b986597fdb4",
+        "sale_id": "01304311-0571-4e0d-8ed0-4d53879cb1cb",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "quantity": 1,
+        "unit_price": "68.00",
+        "total": "68.00",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      }
+    ],
+    "orders": [
+      {
+        "id": "ORD-5128",
+        "customer": "Northwind Retail",
+        "total": "842.50",
+        "status": "new",
+        "date": "2026-11-23T05:39:06.252Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5127",
+        "customer": "Blue Harbor Studio",
+        "total": "319.00",
+        "status": "new",
+        "date": "2026-11-23T05:39:06.308Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5126",
+        "customer": "Pinecrest Offices",
+        "total": "1258.75",
+        "status": "processing",
+        "date": "2026-11-23T05:39:06.362Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5125",
+        "customer": "Lumen Works",
+        "total": "486.25",
+        "status": "new",
+        "date": "2026-11-22T05:39:06.415Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5124",
+        "customer": "Hearth & Home",
+        "total": "734.00",
+        "status": "processing",
+        "date": "2026-11-22T05:39:06.468Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5123",
+        "customer": "Cobalt Labs",
+        "total": "2145.50",
+        "status": "completed",
+        "date": "2026-11-22T05:39:06.522Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5122",
+        "customer": "Willow Creek Co.",
+        "total": "198.00",
+        "status": "new",
+        "date": "2026-11-21T05:39:06.574Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5121",
+        "customer": "Atlas Engineering",
+        "total": "967.75",
+        "status": "processing",
+        "date": "2026-11-21T05:39:06.630Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5120",
+        "customer": "Meridian Clinic",
+        "total": "1532.00",
+        "status": "completed",
+        "date": "2026-11-21T05:39:06.684Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5119",
+        "customer": "Nova Design Group",
+        "total": "429.50",
+        "status": "cancelled",
+        "date": "2026-11-20T05:39:06.737Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5118",
+        "customer": "Greenline Foods",
+        "total": "1866.25",
+        "status": "completed",
+        "date": "2026-11-20T05:39:06.789Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5117",
+        "customer": "Summit Legal",
+        "total": "289.00",
+        "status": "new",
+        "date": "2026-11-19T05:39:06.843Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5116",
+        "customer": "Copperfield Media",
+        "total": "1054.50",
+        "status": "processing",
+        "date": "2026-11-19T05:39:06.896Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5115",
+        "customer": "Aster Hotels",
+        "total": "3218.75",
+        "status": "completed",
+        "date": "2026-11-18T05:39:06.950Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5114",
+        "customer": "Fable Bookshop",
+        "total": "412.25",
+        "status": "completed",
+        "date": "2026-11-18T05:39:07.007Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5113",
+        "customer": "Redwood Schools",
+        "total": "678.00",
+        "status": "cancelled",
+        "date": "2026-11-17T05:39:07.059Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5112",
+        "customer": "Beacon Financial",
+        "total": "2478.50",
+        "status": "completed",
+        "date": "2026-11-17T05:39:07.118Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5111",
+        "customer": "Juniper Spa",
+        "total": "563.00",
+        "status": "processing",
+        "date": "2026-11-16T05:39:07.179Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5110",
+        "customer": "Orion Logistics",
+        "total": "1742.00",
+        "status": "completed",
+        "date": "2026-11-15T05:39:07.234Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5109",
+        "customer": "Willow Creek Co.",
+        "total": "958.75",
+        "status": "completed",
+        "date": "2026-11-14T05:39:07.287Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5108",
+        "customer": "Lakeside Dental",
+        "total": "284.50",
+        "status": "cancelled",
+        "date": "2026-11-13T05:39:07.340Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5107",
+        "customer": "Pinecrest Offices",
+        "total": "1326.25",
+        "status": "completed",
+        "date": "2026-11-11T05:39:07.394Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5106",
+        "customer": "Cobalt Labs",
+        "total": "2089.00",
+        "status": "completed",
+        "date": "2026-11-09T05:39:07.448Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5105",
+        "customer": "Hearth & Home",
+        "total": "765.50",
+        "status": "completed",
+        "date": "2026-11-07T05:39:07.509Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5104",
+        "customer": "Nova Design Group",
+        "total": "512.00",
+        "status": "cancelled",
+        "date": "2026-11-05T05:39:07.565Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5103",
+        "customer": "Atlas Engineering",
+        "total": "1498.75",
+        "status": "completed",
+        "date": "2026-11-02T05:39:07.624Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5102",
+        "customer": "Blue Harbor Studio",
+        "total": "622.00",
+        "status": "completed",
+        "date": "2026-10-30T05:39:07.677Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5101",
+        "customer": "Summit Legal",
+        "total": "438.50",
+        "status": "completed",
+        "date": "2026-10-26T05:39:07.731Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5100",
+        "customer": "Greenline Foods",
+        "total": "1971.25",
+        "status": "completed",
+        "date": "2026-10-21T05:39:07.783Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5099",
+        "customer": "Aster Hotels",
+        "total": "2640.00",
+        "status": "completed",
+        "date": "2026-10-15T05:39:07.837Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": null,
+        "created_at": "2026-11-23T05:39:01.596Z",
+        "updated_at": "2026-11-23T05:39:01.596Z"
+      },
+      {
+        "id": "ORD-5129",
+        "customer": "Test Customer Retail",
+        "total": "999.50",
+        "status": "processing",
+        "date": "2026-11-23T05:42:15.030Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": "Created via automated test",
+        "created_at": "2026-11-23T05:42:11.104Z",
+        "updated_at": "2026-11-23T05:42:11.411Z"
+      },
+      {
+        "id": "ORD-5130",
+        "customer": "Audit Test Enterprise",
+        "total": "450.00",
+        "status": "processing",
+        "date": "2026-11-23T06:13:05.433Z",
+        "created_by": "66666666-6666-4666-8666-666666666666",
+        "notes": "Priority express order",
+        "created_at": "2026-11-23T06:13:01.485Z",
+        "updated_at": "2026-11-23T06:13:01.659Z"
+      }
+    ],
+    "order_items": [],
+    "stock_transactions": [
+      {
+        "id": "aa34c1a8-e60d-449d-9917-65fbd0aeaea7",
+        "product_id": "30a3b0d0-2239-47c8-ac8e-93575c1c5cab",
+        "type": "in",
+        "quantity": 24,
+        "previous_quantity": 18,
+        "new_quantity": 42,
+        "reason": "Shipment received",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "f32e72c5-2eca-4015-ad7c-c687b48200cc",
+        "product_id": "c7d51db8-5ea4-4d3b-b6fa-90581dd2d0fb",
+        "type": "out",
+        "quantity": 6,
+        "previous_quantity": 6,
+        "new_quantity": 0,
+        "reason": "Dispatched to customer",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "84c92743-898c-4cc7-94fb-c7b5c85cbfc6",
+        "product_id": "d29102ef-479e-4570-bea0-fbd70f3bbaf6",
+        "type": "out",
+        "quantity": 18,
+        "previous_quantity": 138,
+        "new_quantity": 120,
+        "reason": "Bulk office order",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "ea70ce1d-8abf-4b5f-a0e6-413ec2dccc36",
+        "product_id": "a78a5821-6acd-4c1d-8a6b-6b0dd214f8a3",
+        "type": "out",
+        "quantity": 12,
+        "previous_quantity": 20,
+        "new_quantity": 8,
+        "reason": "Sold in retail order",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "4418afe0-1f56-482f-882d-35bea99477f5",
+        "product_id": "a1b97821-e5a5-4063-a2c1-3cf97b0ff450",
+        "type": "in",
+        "quantity": 10,
+        "previous_quantity": 13,
+        "new_quantity": 23,
+        "reason": "Vendor shipment",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "7f3e48fe-7f76-46c0-91be-0976d3dc3487",
+        "product_id": "0cecde76-b25c-4e91-9895-cd59b843091e",
+        "type": "adjustment",
+        "quantity": 3,
+        "previous_quantity": 7,
+        "new_quantity": 4,
+        "reason": "Cycle count physical adjustment",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "d18ec5d5-8f55-4b73-8a3c-d598282216c3",
+        "product_id": "d9a47e98-3f33-4082-b916-b2a6b3445314",
+        "type": "in",
+        "quantity": 60,
+        "previous_quantity": 150,
+        "new_quantity": 210,
+        "reason": "Restock batch",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "date": "2026-11-23T06:00:56.769Z",
+        "created_at": "2026-11-23T06:00:56.769Z"
+      }
+    ],
+    "notifications": [
+      {
+        "id": "63c805d8-5a57-4481-8d11-46839b2586ec",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "title": "Low Stock Alert",
+        "message": "Timber Standing Desk is below minimum level (7 units remaining)",
+        "type": "low_stock",
+        "related_id": null,
+        "related_type": "product",
+        "read": false,
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "16735d6d-7792-4cb4-ab60-257d24f75ad9",
+        "user_id": "55555555-5555-4555-8555-555555555555",
+        "title": "Pending Order",
+        "message": "Purchase order for Northwind Supply Co. has been pending for 3 days",
+        "type": "order",
+        "related_id": null,
+        "related_type": "product",
+        "read": false,
+        "created_at": "2026-11-23T06:00:56.769Z"
+      },
+      {
+        "id": "c5725ae1-3a6a-47f1-b469-aefaec782418",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "title": "Low Stock Alert",
+        "message": "Nimbus Mechanical Keyboard is out of stock (0 units remaining)",
+        "type": "low_stock",
+        "related_id": null,
+        "related_type": "product",
+        "read": true,
+        "created_at": "2026-11-23T06:00:56.769Z"
+      }
+    ],
+    "user_activity": [
+      {
+        "id": "37714bb1-54b9-45e3-a176-11228b586bbc",
+        "user_id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::ffff:127.0.0.1",
+          "userAgent": "node",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:07:21.836Z"
+      },
+      {
+        "id": "f04314f5-c2e6-4e88-adc2-2cab4aae1465",
+        "user_id": "22222222-2222-4222-8222-222222222222",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::ffff:127.0.0.1",
+          "userAgent": "node",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:07:22.731Z"
+      },
+      {
+        "id": "88e112f8-5533-4410-804f-c0d02dc0ec75",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::ffff:127.0.0.1",
+          "userAgent": "node",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:07:24.035Z"
+      },
+      {
+        "id": "aa8c5c11-18b5-46eb-abf2-e939e7167c0b",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::ffff:127.0.0.1",
+          "userAgent": "node",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:07:25.258Z"
+      },
+      {
+        "id": "3c12a2d2-1276-4194-ba47-a577ccb94f4b",
+        "user_id": "55555555-5555-4555-8555-555555555555",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::ffff:127.0.0.1",
+          "userAgent": "node",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:07:26.520Z"
+      },
+      {
+        "id": "a5b7e9b9-bd72-4b61-a2d5-2e7260ad75a5",
+        "user_id": "66666666-6666-4666-8666-666666666666",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::ffff:127.0.0.1",
+          "userAgent": "node",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:07:27.742Z"
+      },
+      {
+        "id": "932bbd21-f3c0-45c3-a30a-d120abcf543b",
+        "user_id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::ffff:127.0.0.1",
+          "userAgent": "node"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:07:28.796Z"
+      },
+      {
+        "id": "7f69f08c-4717-4701-b7cc-a86ca8fc0fc8",
+        "user_id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:11:11.687Z"
+      },
+      {
+        "id": "1259400a-c3c7-4f08-a149-335b7d8258bd",
+        "user_id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:11:30.683Z"
+      },
+      {
+        "id": "e99c2454-0778-4c71-bf2e-82de1c12ebec",
+        "user_id": "22222222-2222-4222-8222-222222222222",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:16:18.604Z"
+      },
+      {
+        "id": "69c1bc5d-badd-4ddc-85f2-987c16da3ed2",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:18:19.483Z"
+      },
+      {
+        "id": "9ddb8460-e10f-45de-a3d4-ffa256d0f0bd",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:19:10.145Z"
+      },
+      {
+        "id": "dfdb63c6-607b-420c-a130-52ddfefa32c9",
+        "user_id": "55555555-5555-4555-8555-555555555555",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:21:13.730Z"
+      },
+      {
+        "id": "35042731-3150-481c-82ba-4ce774c88fea",
+        "user_id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:23:16.345Z"
+      },
+      {
+        "id": "b4cb4784-d2f3-4069-b5ef-922167375f1a",
+        "user_id": "66666666-6666-4666-8666-666666666666",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:24:01.789Z"
+      },
+      {
+        "id": "f2d08764-65e0-4733-87c6-caaeb2095cba",
+        "user_id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:34:44.130Z"
+      },
+      {
+        "id": "b0fa36b3-455e-4ee5-80bd-f65c46540356",
+        "user_id": "66666666-6666-4666-8666-666666666666",
+        "action": "Created order ORD-5129",
+        "module": "Orders",
+        "details": {
+          "total": 999.5,
+          "orderId": "ORD-5129",
+          "customer": "Test Customer Retail"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:42:11.172Z"
+      },
+      {
+        "id": "4f615428-e802-4a03-8e51-88238722a67a",
+        "user_id": "66666666-6666-4666-8666-666666666666",
+        "action": "Changed order ORD-5129 status to Processing",
+        "module": "Orders",
+        "details": {
+          "newStatus": "Processing",
+          "updatedOrderId": "ORD-5129"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:42:11.469Z"
+      },
+      {
+        "id": "1ff91229-4e59-4b0b-be44-461b2589a08f",
+        "user_id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+          "rememberMe": true
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T05:46:31.389Z"
+      },
+      {
+        "id": "3918d0b0-fd7f-492c-a3f9-fd57e86411cf",
+        "user_id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "node"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:11:26.727Z"
+      },
+      {
+        "id": "1eef5922-0ef8-48aa-b2f2-d156d6021399",
+        "user_id": "22222222-2222-4222-8222-222222222222",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "node"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:11:28.836Z"
+      },
+      {
+        "id": "1f636d40-5bf6-43e1-b471-23fdb3257d29",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "node"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:11:30.558Z"
+      },
+      {
+        "id": "238d49fc-527a-430f-8074-018913ee4051",
+        "user_id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "node"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:12:51.177Z"
+      },
+      {
+        "id": "032a0970-43fb-4934-a584-e4d8cadb44fd",
+        "user_id": "22222222-2222-4222-8222-222222222222",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "node"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:12:52.102Z"
+      },
+      {
+        "id": "7216ccf9-cc6a-407b-bf69-2f5a46eb2bc7",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "node"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:12:53.017Z"
+      },
+      {
+        "id": "fbeab2c9-58c3-44cf-992b-3dffb5ee530e",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "node"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:12:53.975Z"
+      },
+      {
+        "id": "4648b9ca-6039-4f2e-a844-3daa63bfba3c",
+        "user_id": "55555555-5555-4555-8555-555555555555",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "node"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:12:54.901Z"
+      },
+      {
+        "id": "328d2cf3-a9e7-4348-84a8-b5a6399c23c0",
+        "user_id": "66666666-6666-4666-8666-666666666666",
+        "action": "User login",
+        "module": "Authentication",
+        "details": {
+          "ip": "::1",
+          "userAgent": "node"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:12:55.799Z"
+      },
+      {
+        "id": "d95e89fc-3a72-4c31-ab62-e6fd574132a0",
+        "user_id": "22222222-2222-4222-8222-222222222222",
+        "action": "Created product Audit Test Mousepad",
+        "module": "Products",
+        "details": {
+          "sku": "AUDIT-PAD-99",
+          "productId": "4a6ca33c-f798-404a-a7f0-f0e0907876b3"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:12:58.137Z"
+      },
+      {
+        "id": "90861a52-205a-4644-ac6c-a7d2196b7f52",
+        "user_id": "22222222-2222-4222-8222-222222222222",
+        "action": "Updated product Audit Test Mousepad",
+        "module": "Products",
+        "details": {
+          "updatedProductId": "4a6ca33c-f798-404a-a7f0-f0e0907876b3"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:12:58.379Z"
+      },
+      {
+        "id": "1a65cdce-dae1-4e2b-ac40-2604e97c05a3",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "action": "Recorded stock in (15 units) for Audit Test Mousepad",
+        "module": "Stock",
+        "details": {
+          "type": "in",
+          "quantity": 15,
+          "productId": "4a6ca33c-f798-404a-a7f0-f0e0907876b3",
+          "transactionId": "35b59e37-1e0c-4d99-9484-b05f3979288d"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:12:58.726Z"
+      },
+      {
+        "id": "3b7d990a-6fb4-4929-aa96-cfb836c31485",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "action": "Recorded stock out (10 units) for Audit Test Mousepad",
+        "module": "Stock",
+        "details": {
+          "type": "out",
+          "quantity": 10,
+          "productId": "4a6ca33c-f798-404a-a7f0-f0e0907876b3",
+          "transactionId": "ee03f47e-ea3c-4c00-934a-01a2ba0233af"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:12:59.081Z"
+      },
+      {
+        "id": "b91260db-4865-4829-8fd2-0e3bde03ebf2",
+        "user_id": "44444444-4444-4444-8444-444444444444",
+        "action": "Recorded stock adjustment (40 units) for Audit Test Mousepad",
+        "module": "Stock",
+        "details": {
+          "type": "adjustment",
+          "quantity": 40,
+          "productId": "4a6ca33c-f798-404a-a7f0-f0e0907876b3",
+          "transactionId": "e248cd71-27c5-41a5-95c3-42d8313e1148"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:12:59.427Z"
+      },
+      {
+        "id": "dddf5274-e5d1-40c6-8bb3-250da24ae142",
+        "user_id": "33333333-3333-4333-8333-333333333333",
+        "action": "Created sale 74fa5b9e-2b67-443a-b7f5-69f5a293f51f",
+        "module": "Sales",
+        "details": {
+          "total": 224,
+          "saleId": "74fa5b9e-2b67-443a-b7f5-69f5a293f51f",
+          "itemsCount": 8,
+          "salespersonId": "33333333-3333-4333-8333-333333333333"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:12:59.940Z"
+      },
+      {
+        "id": "0dd22094-4247-4e5d-b4e8-6d2ae3d4b678",
+        "user_id": "55555555-5555-4555-8555-555555555555",
+        "action": "Received 10 units on purchase order 671b7e57-41e0-43c6-886f-49c77093e0f0",
+        "module": "Purchase",
+        "details": {
+          "purchaseOrderId": "671b7e57-41e0-43c6-886f-49c77093e0f0",
+          "receivedQuantity": 10
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:13:00.734Z"
+      },
+      {
+        "id": "432b97e5-33bf-406b-b93b-bee80ecc0540",
+        "user_id": "55555555-5555-4555-8555-555555555555",
+        "action": "Received 10 units on purchase order 671b7e57-41e0-43c6-886f-49c77093e0f0",
+        "module": "Purchase",
+        "details": {
+          "purchaseOrderId": "671b7e57-41e0-43c6-886f-49c77093e0f0",
+          "receivedQuantity": 10
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:13:01.298Z"
+      },
+      {
+        "id": "0b732bf3-507d-4b9a-9011-58093eae104d",
+        "user_id": "66666666-6666-4666-8666-666666666666",
+        "action": "Created order ORD-5130",
+        "module": "Orders",
+        "details": {
+          "total": 450,
+          "orderId": "ORD-5130",
+          "customer": "Audit Test Enterprise"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:13:01.542Z"
+      },
+      {
+        "id": "ab1a49b1-cae4-42ee-aa1e-1c62bdad8115",
+        "user_id": "66666666-6666-4666-8666-666666666666",
+        "action": "Changed order ORD-5130 status to Processing",
+        "module": "Orders",
+        "details": {
+          "newStatus": "Processing",
+          "updatedOrderId": "ORD-5130"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:13:01.718Z"
+      },
+      {
+        "id": "d4a70a52-20fd-40ee-9e87-561648506890",
+        "user_id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "action": "Created user Audit Temporary Staff",
+        "module": "User Management",
+        "details": {
+          "newUserId": "a194ee2e-e94a-4fd8-a6de-eec2bc0f36a7",
+          "newUserRole": "stock"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:13:02.809Z"
+      },
+      {
+        "id": "bac6d9b1-9683-40e9-9ba5-737bb222b119",
+        "user_id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "action": "Changed role of Audit Temporary Staff from stock to product",
+        "module": "User Management",
+        "details": {
+          "newRole": "product",
+          "previousRole": "stock",
+          "changedUserId": "a194ee2e-e94a-4fd8-a6de-eec2bc0f36a7"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:13:02.985Z"
+      },
+      {
+        "id": "eb668fae-bea1-46e9-a5ce-61c91bb229f1",
+        "user_id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "action": "Deactivated user Audit Temporary Staff",
+        "module": "User Management",
+        "details": {
+          "userId": "a194ee2e-e94a-4fd8-a6de-eec2bc0f36a7",
+          "newStatus": "deactivated"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:13:03.156Z"
+      },
+      {
+        "id": "40e2558d-f177-4f39-a1c0-1015fc4bbc89",
+        "user_id": "42c5a62e-93d7-4c55-b816-b9e8bb518050",
+        "action": "Reset password for Audit Temporary Staff",
+        "module": "User Management",
+        "details": {
+          "resetUserId": "a194ee2e-e94a-4fd8-a6de-eec2bc0f36a7"
+        },
+        "ip": null,
+        "user_agent": null,
+        "created_at": "2026-11-23T06:13:04.026Z"
+      }
+    ]
+  },
+  "counts": {
+    "roles": 6,
+    "permissions": 37,
+    "role_permissions": 83,
+    "users": 6,
+    "settings": 0,
+    "categories": 5,
+    "products": 22,
+    "suppliers": 8,
+    "purchase_orders": 9,
+    "purchase_order_items": 8,
+    "sales": 11,
+    "sale_items": 10,
+    "orders": 32,
+    "order_items": 0,
+    "stock_transactions": 7,
+    "notifications": 3,
+    "user_activity": 42
+  }
+}
