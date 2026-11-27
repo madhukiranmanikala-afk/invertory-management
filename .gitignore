@@ -3,3 +3,10 @@ node_modules/
 dist/
 *.log
 backup/
+
+.env
+.env.*
+!.env.example
+backend/node_modules/
+
+backend/backups/
