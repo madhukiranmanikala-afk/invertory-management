@@ -1,9 +1,35 @@
 import express from 'express';
 import { pool } from '../config/db.js';
 import { authenticateToken } from '../middleware/auth.js';
+import { getAttendanceList } from '../services/attendanceService.js';
 
 const router = express.Router();
 router.use(authenticateToken);
+
+// Get employee attendance and working hours tracking
+router.get('/attendance', async (req, res) => {
+  try {
+    const filters = {
+      employeeId: req.query.employeeId,
+      employeeName: req.query.employeeName || req.query.name,
+      role: req.query.role,
+      date: req.query.date,
+      status: req.query.status,
+    };
+
+    const records = await getAttendanceList(pool, {
+      user: req.user,
+      filters,
+    });
+
+    return res.status(200).json({
+      attendance: records,
+    });
+  } catch (error) {
+    console.error('Get attendance error:', error);
+    return res.status(500).json({ message: 'Internal server error.' });
+  }
+});
 
 // Get activity records
 router.get('/', async (req, res) => {
@@ -30,6 +56,7 @@ router.get('/', async (req, res) => {
         id: row.id,
         userId: row.user_id,
         user: row.user_name || 'System',
+        userName: row.user_name || 'System',
         action: row.action,
         module: row.module,
         details: row.details,

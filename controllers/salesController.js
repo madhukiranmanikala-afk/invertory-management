@@ -1,5 +1,7 @@
 import { pool } from '../config/db.js';
 import { logActivity } from '../middleware/auth.js';
+import { addNotification } from '../utils/notifications.js';
+import { AiForecastService } from '../services/aiForecastService.js';
 
 // Sales Controller: List all sales
 export async function getSales(req, res) {
@@ -263,6 +265,41 @@ export async function createSale(req, res) {
       salespersonId,
       itemsCount: totalItemsCount,
       total: finalTotal,
+    });
+
+    // Notify new sale
+    await addNotification({
+      title: 'New Sale Completed',
+      message: `Sale completed for ₹${finalTotal.toLocaleString()} (${totalItemsCount} item(s))`,
+      type: 'order',
+      relatedId: createdSale.id,
+      relatedType: 'sale',
+    });
+
+    // Notify low stock / zero stock for sold items
+    for (const item of processedItems) {
+      if (item.newQty <= 0) {
+        await addNotification({
+          title: 'Out of Stock Alert',
+          message: `Product "${item.productName}" is now out of stock (0 units remaining).`,
+          type: 'low_stock',
+          relatedId: item.productId,
+          relatedType: 'product',
+        });
+      } else if (item.newQty <= 10) {
+        await addNotification({
+          title: 'Low Stock Alert',
+          message: `Product "${item.productName}" is running low (${item.newQty} units remaining).`,
+          type: 'low_stock',
+          relatedId: item.productId,
+          relatedType: 'product',
+        });
+      }
+    }
+
+    // Automatically trigger AI inventory forecasting and smart alerts for the updated products
+    AiForecastService.evaluateAndGenerateAlerts(processedItems.map((i) => i.productId)).catch((err) => {
+      console.error('Background AI forecast evaluation error after sale:', err.message);
     });
 
     return res.status(201).json({

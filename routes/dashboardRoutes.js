@@ -39,6 +39,13 @@ router.get('/dashboard/:roleKey', (req, res) => {
     .catch((err) => res.status(500).json({ message: err.message }));
 });
 
+router.get('/', (req, res) => {
+  const roleKey = req.query.role || req.user?.role || 'owner';
+  getDashboard(roleKey)
+    .then((data) => res.json(data))
+    .catch((err) => res.status(500).json({ message: err.message }));
+});
+
 router.get('/:roleKey', (req, res) => {
   const roleKey = req.params.roleKey || req.user?.role || 'owner';
   getDashboard(roleKey)

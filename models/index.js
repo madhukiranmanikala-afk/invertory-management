@@ -55,7 +55,7 @@ export async function updateUser(id, userData) {
 
 export async function updateUserRole(id, role) {
   const result = await pool.query(
-    `UPDATE users SET role = $1, session_version = COALESCE((SELECT session_version FROM users WHERE id = $1), 1) + 1, updated_at = CURRENT_TIMESTAMP WHERE id = $2 RETURNING id, name, email, role, status, updated_at`,
+    `UPDATE users SET role = $1, session_version = COALESCE(session_version, 1) + 1, updated_at = CURRENT_TIMESTAMP WHERE id = $2 RETURNING id, name, email, role, status, session_version, updated_at`,
     [role, id]
   );
   return result.rows[0];

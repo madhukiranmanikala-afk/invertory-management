@@ -69,6 +69,7 @@ CREATE TABLE IF NOT EXISTS role_permissions (
 -- ============================================
 CREATE TABLE IF NOT EXISTS users (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  employee_id VARCHAR(50) UNIQUE,
   name VARCHAR(100) NOT NULL,
   email VARCHAR(100) UNIQUE NOT NULL,
   password VARCHAR(255) NOT NULL,
@@ -320,6 +321,29 @@ CREATE TABLE IF NOT EXISTS user_activity (
 CREATE INDEX IF NOT EXISTS idx_user_activity_user ON user_activity(user_id);
 CREATE INDEX IF NOT EXISTS idx_user_activity_module ON user_activity(module);
 CREATE INDEX IF NOT EXISTS idx_user_activity_created ON user_activity(created_at);
+
+-- ============================================
+-- Table: attendance
+-- ============================================
+CREATE TABLE IF NOT EXISTS attendance (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  login_time TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  logout_time TIMESTAMP WITH TIME ZONE,
+  working_hours NUMERIC(6, 2),
+  working_hours_formatted VARCHAR(50),
+  status VARCHAR(30) NOT NULL DEFAULT 'Active',
+  ip_address VARCHAR(50),
+  user_agent TEXT,
+  notes TEXT,
+  created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+);
+
+-- Indexes for attendance
+CREATE INDEX IF NOT EXISTS idx_attendance_user ON attendance(user_id);
+CREATE INDEX IF NOT EXISTS idx_attendance_login ON attendance(login_time);
+CREATE INDEX IF NOT EXISTS idx_attendance_status ON attendance(status);
 
 -- ============================================
 -- Table: settings

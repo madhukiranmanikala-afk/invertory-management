@@ -1,5 +1,6 @@
 import { pool } from '../config/db.js';
 import { logActivity } from '../middleware/auth.js';
+import { addNotification } from '../utils/notifications.js';
 
 // Stock Controller
 export async function getStockTransactions(req, res) {
@@ -134,6 +135,26 @@ export async function createStockTransaction(req, res) {
       type,
       quantity: numQty,
     });
+
+    // Check low stock and out of stock conditions
+    const minLevel = Number(product.min_stock_level || product.min_level || 10);
+    if (newQty <= 0) {
+      await addNotification({
+        title: 'Out of Stock Alert',
+        message: `Product "${product.name}" has reached 0 stock units.`,
+        type: 'low_stock',
+        relatedId: product.id,
+        relatedType: 'product',
+      });
+    } else if (newQty <= minLevel) {
+      await addNotification({
+        title: 'Low Stock Alert',
+        message: `Product "${product.name}" is running low (${newQty} units remaining, threshold: ${minLevel}).`,
+        type: 'low_stock',
+        relatedId: product.id,
+        relatedType: 'product',
+      });
+    }
 
     return res.status(201).json({
       message: 'Stock transaction created successfully',

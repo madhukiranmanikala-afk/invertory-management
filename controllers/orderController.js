@@ -1,5 +1,6 @@
 import { pool } from '../config/db.js';
 import { logActivity } from '../middleware/auth.js';
+import { addNotification } from '../utils/notifications.js';
 
 // Helper: capitalize status for frontend ('new' -> 'New')
 function formatOrderStatus(status) {
@@ -181,6 +182,13 @@ export async function createOrder(req, res) {
       });
     }
 
+    await addNotification({
+      title: 'New Customer Order',
+      message: `Order ${orderId} received from ${String(customer).trim()} for ₹${Number(total).toLocaleString()}`,
+      type: 'order',
+      relatedType: 'order',
+    });
+
     const created = result.rows[0];
     return res.status(201).json({
       message: 'Order created successfully',
@@ -288,6 +296,13 @@ export async function updateOrderStatus(req, res) {
         newStatus: status,
       });
     }
+
+    await addNotification({
+      title: 'Order Status Changed',
+      message: `Order ${id} status changed to ${status}`,
+      type: 'order',
+      relatedType: 'order',
+    });
 
     const updated = result.rows[0];
     return res.status(200).json({

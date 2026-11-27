@@ -1,5 +1,6 @@
 import { pool } from '../config/db.js';
 import { logActivity } from '../middleware/auth.js';
+import { addNotification } from '../utils/notifications.js';
 
 // Purchase Controller
 export async function getSuppliers(req, res) {
@@ -279,6 +280,14 @@ export async function createPurchaseOrder(req, res) {
       supplierId,
     });
 
+    await addNotification({
+      title: 'New Purchase Order Created',
+      message: `Purchase order created for ${supplier.rows[0].name} (₹${Number(total).toLocaleString()})`,
+      type: 'order',
+      relatedId: po.id,
+      relatedType: 'purchase',
+    });
+
     return res.status(201).json({
       message: 'Purchase order created successfully',
       purchaseOrder: {
@@ -444,6 +453,14 @@ export async function receivePurchaseOrder(req, res) {
     await logActivity(pool, req.user?.id, `Received ${receivedQty} units on purchase order ${id}`, 'Purchase', {
       purchaseOrderId: id,
       receivedQuantity: receivedQty,
+    });
+
+    await addNotification({
+      title: 'Purchase Order Received',
+      message: `Purchase order ${id} received ${receivedQty} units (Status: ${newStatus})`,
+      type: 'order',
+      relatedId: id,
+      relatedType: 'purchase',
     });
 
     return res.status(200).json({

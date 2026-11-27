@@ -1,5 +1,6 @@
 
 import express from 'express';
+import { authenticateToken } from '../middleware/auth.js';
 
 import {
   login,
@@ -17,11 +18,19 @@ import {
 
 const router = express.Router();
 
+const optionalAuth = (req, res, next) => {
+  const authHeader = req.headers['authorization'];
+  if (authHeader && authHeader.startsWith('Bearer ')) {
+    return authenticateToken(req, res, next);
+  }
+  next();
+};
+
 // Authentication routes
 router.post('/login', login);
-router.get('/me', getMe);
+router.get('/me', authenticateToken, getMe);
 router.post('/refresh-token', refreshTokenHandler);
-router.post('/logout', logout);
+router.post('/logout', optionalAuth, logout);
 router.post('/forgot-password', forgotPassword);
 
 // User management routes

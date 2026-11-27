@@ -1,11 +1,17 @@
-import { Pool } from 'pg';
-import bcrypt from 'bcryptjs';
-import fs from 'fs';
+import dotenv from 'dotenv';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+
+dotenv.config({ path: path.join(__dirname, '../.env') });
+dotenv.config();
+
+import { Pool } from 'pg';
+import pgConn from 'pg-connection-string';
+import bcrypt from 'bcryptjs';
+import fs from 'fs';
 
 // Supabase and cloud-hosted Postgres require SSL
 const connectionString = (process.env.DATABASE_URL || '').trim();
@@ -17,13 +23,35 @@ const isSslRequired = Boolean(
   process.env.NODE_ENV === 'production'
 );
 
-export const pool = new Pool({
-  connectionString: connectionString || undefined,
-  ssl: isSslRequired ? { rejectUnauthorized: false } : false,
+let poolConfig = {
   max: 20,
   idleTimeoutMillis: 30000,
   connectionTimeoutMillis: 10000,
-});
+};
+
+if (connectionString) {
+  try {
+    const parsed = pgConn.parse(connectionString);
+    if (parsed.password) {
+      try {
+        parsed.password = decodeURIComponent(parsed.password);
+      } catch {}
+    }
+    poolConfig = {
+      ...poolConfig,
+      ...parsed,
+      ssl: isSslRequired ? { rejectUnauthorized: false } : false,
+    };
+  } catch {
+    poolConfig = {
+      ...poolConfig,
+      connectionString,
+      ssl: isSslRequired ? { rejectUnauthorized: false } : false,
+    };
+  }
+}
+
+export const pool = new Pool(poolConfig);
 
 pool.on('error', (err) => {
   console.error('Unexpected idle client error on PostgreSQL pool:', err.message);
@@ -45,33 +73,37 @@ export const REQUIRED_TABLES = [
   'order_items',
   'stock_transactions',
   'notifications',
+  'attendance',
   'user_activity',
   'settings',
 ];
 
 export async function ensureDemoAccounts(clientPool) {
   const accounts = [
-    { id: '11111111-1111-4111-8111-111111111111', name: 'System Owner', email: 'owner@inventory.com', pass: 'Owner@123', role: 'owner', phone: '+91 98765 43210' },
-    { id: '22222222-2222-4222-8222-222222222222', name: 'Product Manager', email: 'product@inventory.com', pass: 'Product@123', role: 'product', phone: '+91 98765 43211' },
-    { id: '33333333-3333-4333-8333-333333333333', name: 'Sales Manager', email: 'sales@inventory.com', pass: 'Sales@123', role: 'sales', phone: '+91 98765 43212' },
-    { id: '44444444-4444-4444-8444-444444444444', name: 'Stock Manager', email: 'stock@inventory.com', pass: 'Stock@123', role: 'stock', phone: '+91 98765 43213' },
-    { id: '55555555-5555-4555-8555-555555555555', name: 'Purchase Manager', email: 'purchase@inventory.com', pass: 'Purchase@123', role: 'purchase', phone: '+91 98765 43214' },
-    { id: '66666666-6666-4666-8666-666666666666', name: 'Order Manager', email: 'orders@inventory.com', pass: 'Orders@123', role: 'orders', phone: '+91 98765 43215' },
+    { id: '42c5a62e-93d7-4c55-b816-b9e8bb518050', employeeId: 'EMP001', name: 'System Owner', email: 'owner@inventory.com', pass: 'Owner@123', role: 'owner', phone: '+91 98765 43210' },
+    { id: '22222222-2222-4222-8222-222222222222', employeeId: 'EMP002', name: 'Product Manager', email: 'product@inventory.com', pass: 'Product@123', role: 'product', phone: '+91 98765 43211' },
+    { id: '33333333-3333-4333-8333-333333333333', employeeId: 'EMP003', name: 'Sales Manager', email: 'sales@inventory.com', pass: 'Sales@123', role: 'sales', phone: '+91 98765 43212' },
+    { id: '44444444-4444-4444-8444-444444444444', employeeId: 'EMP004', name: 'Stock Manager', email: 'stock@inventory.com', pass: 'Stock@123', role: 'stock', phone: '+91 98765 43213' },
+    { id: '55555555-5555-4555-8555-555555555555', employeeId: 'EMP005', name: 'Purchase Manager', email: 'purchase@inventory.com', pass: 'Purchase@123', role: 'purchase', phone: '+91 98765 43214' },
+    { id: '66666666-6666-4666-8666-666666666666', employeeId: 'EMP006', name: 'Order Manager', email: 'orders@inventory.com', pass: 'Orders@123', role: 'orders', phone: '+91 98765 43215' },
   ];
 
   try {
     for (const acc of accounts) {
-      const existing = await clientPool.query('SELECT id, password FROM users WHERE LOWER(email) = LOWER($1)', [acc.email]);
+      const existing = await clientPool.query('SELECT id, password, employee_id FROM users WHERE LOWER(email) = LOWER($1)', [acc.email]);
       if (existing.rows.length === 0) {
         const hash = await bcrypt.hash(acc.pass, 12);
         await clientPool.query(
-          `INSERT INTO users (id, name, email, password, role, status, phone, created_at, updated_at)
-           VALUES ($1, $2, $3, $4, $5, 'active', $6, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
+          `INSERT INTO users (id, employee_id, name, email, password, role, status, phone, created_at, updated_at)
+           VALUES ($1, $2, $3, $4, $5, $6, 'active', $7, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
            ON CONFLICT (email) DO NOTHING`,
-          [acc.id, acc.name, acc.email, hash, acc.role, acc.phone]
+          [acc.id, acc.employeeId, acc.name, acc.email, hash, acc.role, acc.phone]
         );
         console.log(`Created missing demo account: ${acc.email} (${acc.role})`);
       } else {
+        if (!existing.rows[0].employee_id) {
+          await clientPool.query('UPDATE users SET employee_id = $1 WHERE id = $2', [acc.employeeId, existing.rows[0].id]);
+        }
         const isMatch = await bcrypt.compare(acc.pass, existing.rows[0].password || '');
         if (!isMatch) {
           const hash = await bcrypt.hash(acc.pass, 12);
